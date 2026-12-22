@@ -1,2 +1,18 @@
-DBD Atlas 0.8.2 Stable
-Extraia os 14 arquivos e envie todos à raiz do repositório GitHub Pages. Exporte o progresso antes de atualizar. Chaves de armazenamento preservadas. Rodapé original provisório, sem arte ou logotipo oficial.
+DBD Atlas — 0.9 Stable
+22/12/2026 | xBrunera
+
+10 mapas, 2 reinos, 90 regiões NUMPAD.
+MacMillan Estate e Autohaven Wreckers completos.
+Tutorial visual em cinco etapas, PT-BR/EN, variantes procedurais e referências ambientais.
+
+PUBLICAÇÃO
+Extraia os 14 arquivos na raiz do repositório GitHub, substituindo os anteriores.
+GitHub Pages: branch main, pasta / (root).
+Antes de atualizar, exporte o progresso pelas configurações do site.
+As chaves de armazenamento e o formato de backup foram mantidos.
+Após publicar, confira tutorial, mapas, desafio e progresso no mesmo navegador.
+
+REVISÃO
+Sintaxe dos sete arquivos JS validada. Mapas preservados da dev.7 aprovada.
+Teste automatizado no navegador bloqueado pelo ambiente; validação final após publicação.
+Projeto independente de fãs, sem afiliação com Behaviour Interactive.

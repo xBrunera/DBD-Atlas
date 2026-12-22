@@ -1,6 +1,2 @@
-DBD Atlas 0.8 Stable
-Base: 0.8 Beta validada em PC e celular.
-Publique os dez arquivos na raiz do repositorio oficial.
-As chaves de armazenamento da Beta foram mantidas para preservar dados no mesmo navegador e origem.
-Backups JSON Beta e anteriores sao aceitos se compativeis com o esquema v1.
-Exporte o progresso antes de atualizar.
+DBD Atlas 0.8.2 Stable
+Extraia os 14 arquivos e envie todos à raiz do repositório GitHub Pages. Exporte o progresso antes de atualizar. Chaves de armazenamento preservadas. Rodapé original provisório, sem arte ou logotipo oficial.

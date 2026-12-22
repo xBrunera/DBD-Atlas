@@ -1,4 +1,6 @@
-DBD Atlas 0.8 Beta
-Base: 0.8-dev.6.3. Armazenamento Beta isolado por prefixo.
-Publique todos os arquivos na raiz de um repositorio separado DBD-Atlas-Beta.
-Nao substitua a versao publica antes da validacao.
+DBD Atlas 0.8 Stable
+Base: 0.8 Beta validada em PC e celular.
+Publique os dez arquivos na raiz do repositorio oficial.
+As chaves de armazenamento da Beta foram mantidas para preservar dados no mesmo navegador e origem.
+Backups JSON Beta e anteriores sao aceitos se compativeis com o esquema v1.
+Exporte o progresso antes de atualizar.

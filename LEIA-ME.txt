@@ -1,4 +1,8 @@
-DBD Atlas — 1.0 Stable
-15 mapas: The MacMillan Estate, Autohaven Wreckers e Coldwind Farm.
-Extraia todos os 14 arquivos na mesma pasta e abra index.html.
-Para publicar no GitHub Pages, envie os arquivos extraídos à raiz do repositório.
+DBD Atlas 1.1 Stable
+
+Extraia todos os arquivos e abra index.html.
+Para publicar no GitHub Pages, envie todos os arquivos para a raiz do repositório.
+
+20 mapas aprovados em 6 reinos.
+Novos mapas: Disturbed Ward, Father Campbell's Chapel, The Pale Rose, Grim Pantry e Treatment Theatre.
+Os cinco novos mapas possuem uma configuração inicial.

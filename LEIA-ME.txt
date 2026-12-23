@@ -1,8 +1,10 @@
-DBD Atlas 1.1 Stable
+DBD Atlas 1.2 Stable
+23/12/2026
 
-Extraia todos os arquivos e abra index.html.
-Para publicar no GitHub Pages, envie todos os arquivos para a raiz do repositório.
+Extraia todos os arquivos na mesma pasta e abra index.html.
+Para publicar no GitHub Pages, substitua os arquivos na raiz do repositorio.
 
-20 mapas aprovados em 6 reinos.
-Novos mapas: Disturbed Ward, Father Campbell's Chapel, The Pale Rose, Grim Pantry e Treatment Theatre.
-Os cinco novos mapas possuem uma configuração inicial.
+22 mapas aprovados em 7 reinos.
+Red Forest: Mother's Dwelling e The Temple of Purgation aprovados, com uma configuracao inicial por mapa.
+Referencias cartograficas: SamoelColt. Obstaculos ilustrativos e variaveis entre partidas.
+Projeto independente da comunidade.

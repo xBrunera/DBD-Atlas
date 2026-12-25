@@ -7,10 +7,10 @@ function renderStatus(){
  if(mode==='study') $('status').textContent=tr('Toque em uma região para identificá-la.');
  else if(feedback!==null) $('status').textContent=feedback?(en?`Correct! ${streak} in a row.`:`Correto! ${streak} acerto(s) consecutivo(s).`):(en?'Incorrect! Streak reset.':'Incorreto! Sequência reiniciada.');
  else if(finished) $('status').textContent=en?`Result: ${score}/10 · ${elapsed.toFixed(1)} s. Select Challenge to retry.`:`Resultado: ${score}/10 · ${elapsed.toFixed(1)} s. Selecione Desafio para repetir.`;
- else $('status').textContent=en?`Find region ${target}.`:`Encontre a região ${target}.`;renderChallenge();
+ else $('status').textContent=(en?`Find region ${target}.`:`Encontre a região ${target}.`)+(current.id==='game'?' · '+tr(gameFloor==='upper'?'Andar superior':'Andar inferior'):'');renderChallenge();
 }
 function clearFeedback(){clearTimeout(feedbackTimer);feedbackTimer=null;feedback=null;panel.classList.remove('correct','incorrect','locked');}
-function next(){let old=target;if(mode==='train'){target=trainingTarget(old);if(difficulty==='advanced')angle=90*Math.floor(Math.random()*4);else if(difficulty==='beginner')angle=0;draw()}else{do{target=1+Math.floor(Math.random()*9)}while(target===old)}start=performance.now();renderStatus();}
+function next(){let old=target;if(mode==='train'){target=trainingTarget(old);if(current.id==='game')gameFloor=Math.random()<.5?'upper':'lower';if(difficulty==='advanced')angle=90*Math.floor(Math.random()*4);else if(difficulty==='beginner')angle=0;draw()}else{do{target=1+Math.floor(Math.random()*9)}while(target===old)}start=performance.now();renderStatus();}
 function choose(n){
  if(mode==='study'){$('status').textContent=(lang==='en'?'Region ':'Região ')+n+' — '+[tr('inferior esquerda'),tr('inferior central'),tr('inferior direita'),tr('central esquerda'),tr('centro'),tr('central direita'),tr('superior esquerda'),tr('superior central'),tr('superior direita')][n-1];return;}
  if(feedback!==null||finished||!target)return;

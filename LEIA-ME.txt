@@ -1,5 +1,5 @@
-DBD Atlas 1.3 Stable
-25/12/2026
+DBD Atlas 1.4-dev.4
+26/12/2026
 
 Extraia todos os arquivos na mesma pasta e abra index.html.
 26 mapas aprovados em 10 reinos completos.
@@ -14,3 +14,11 @@ Projeto independente da comunidade.
 1.3-dev.4: Sanctum of Wrath aprovado; Family Residence em validação. 26 mapas, 10 reinos disponíveis.
 
 1.3 Stable: Family Residence aprovado. Todos os 26 mapas validados pelo idealizador.
+
+1.4-dev.1: Mount Ormond Resort em validação; 27 mapas disponíveis, 26 aprovados, 11 reinos disponíveis. Cabana elevada no 1, trator no 6.
+
+1.4-dev.3: Mount Ormond Resort aprovado; Ormond Lake Mine em validação. 28 mapas disponíveis, 27 aprovados. Túnel no 8, tubos no 9, torre no 3.
+
+1.4-dev.3: Ormond Lake Mine aprovado; Hawkins em validação. 29 mapas.
+
+1.4-dev.4: Hawkins e Dead Dawg Saloon aprovados. 30 mapas, 13 reinos.

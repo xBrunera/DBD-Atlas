@@ -1,0 +1,10 @@
+Midwich Elementary School — integração DBD Atlas 1.4-dev.5
+
+- Mapa cadastrado no reino Silent Hill.
+- Os SVGs originais dos dois andares foram incorporados em maps.js.
+- Controle de andar adicionado ao painel do mapa.
+- Regiões NUMPAD transparentes adicionadas para interação com Estudo/Treinamento/Desafio.
+- Arquivos-fonte extraídos midwich-floor1.svg e midwich-floor2.svg mantidos como backup.
+- Não foram alterados os desenhos de Hawkins, Dead Dawg Saloon ou demais mapas.
+
+Nota técnica: a planta Midwich é 2D. A renderização usa o desenho SVG original e o painel de seleção de andar; a projeção isométrica/rotação geométrica dos outros mapas não se aplica diretamente à planta arquitetônica.

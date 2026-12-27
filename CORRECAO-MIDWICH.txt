@@ -1,0 +1,11 @@
+DBD Atlas 1.4-dev.6 — correção de integração Midwich
+
+Correções aplicadas:
+- Midwich Elementary School foi adicionado ao registro principal de mapas, no reino Silent Hill.
+- Nome em português incluído no dicionário de nomes.
+- O roteador de renderização agora chama drawMidwich() ao selecionar Midwich.
+- O seletor #midwichFloor agora atualiza midwichFloor e redesenha a planta ao trocar entre 1º e 2º andar.
+- Nenhuma geometria dos SVGs de Midwich foi alterada.
+- Hawkins, Dead Dawg Saloon e os demais mapas não tiveram seus desenhos modificados.
+
+Validação executada: node --check em core.js, maps.js e app.js.

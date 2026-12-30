@@ -1,0 +1,53 @@
+DBD ATLAS — REVISÃO TÉCNICA 1.4-dev.31
+Base: 1.4-dev.30 (Hartshorne Mall), 30/12/2026.
+
+CADASTRO E INTERFACE
+- Trickster’s Delusion marcado como aprovado.
+- Hartshorne Mall marcado como aprovado provisoriamente.
+- Os 20 reinos passaram a ser enumerados automaticamente pelo cadastro; novos reinos entram no seletor sem edição manual do HTML.
+- Sleepless District passou a aparecer em português como Distrito Insone (tradução de trabalho, não verificada como localização oficial).
+- Tradução de controles de andar e busca sem distinção de acentos/apóstrofos tipográficos.
+- Contagem e informações técnicas atualizadas dinamicamente; README atualizado.
+- Biblioteca usa IDs estáveis para associar mapas e conquistas.
+- Cabeçalho sincronizado ao selecionar, repetir ou iniciar treinamento direcionado.
+
+MODOS E RESULTADOS
+- Regras centralizadas de regiões válidas por mapa e andar.
+- Treinamento percorre combinações válidas de região e pavimento, mantendo os pesos de dificuldade e as estatísticas por região.
+- Desafios de um mapa percorrem combinações válidas sem repetição imediata da mesma combinação. Desafios mistos mantêm a distribuição de regiões e escolhem somente pavimentos válidos.
+- Andar superior de Midwich: removida a área de clique transparente da região 5, inexistente nesse piso. Nenhuma alteração na arte.
+- Hartshorne inferior: 2/5; RPD superior: exclui 4/5; Midwich superior: exclui 5; Hawkins superior segue apenas Estudo.
+- Revisão e mapa de calor selecionam pavimentos em todos os mapas com pisos sorteáveis; as estatísticas gerais de treinamento continuam agregadas por região.
+- O piso original é restaurado após miniaturas; Hawkins em resultados usa o piso inferior do desafio.
+- IDs de clones SVG isolados, evitando interferência entre caixas de recorte, máscaras e gradientes da visualização principal e miniaturas.
+- Cronômetro deixa de agendar quadros fora de desafios ativos.
+- Resposta inválida, repetida durante feedback ou antecipada durante contagem regressiva é ignorada.
+- Foco de teclado visível; rótulos de setores ocultam números nos modos que os desativam.
+- Histórico não apresenta evolução comparando configurações diferentes.
+
+ARMAZENAMENTO
+- Mesmas três chaves de progresso localStorage e formato de backup JSON v1.
+- Leitura, verificação e recuperação defensivas de registros malformados, com conservação dos registros válidos.
+- Importação mantém validação, confirmação e tentativa de reversão se a escrita falhar.
+- Redefinição de mapa recalcula somente recordes efetivamente afetados ou específicos do mapa.
+- Backup normal e exportação da cópia bruta de recuperação separados.
+- Não há alteração ou limpeza automática dos dados válidos existentes. Sessões legadas sem identificação de piso usam o piso padrão na revisão.
+
+PRESERVAÇÃO
+As cinco fontes SVG externas, WebP e a geometria incorporada de todos os 44 mapas são idênticas à versão 1.4-dev.30. Em maps.js foram alterados apenas o controle de clique inexistente de Midwich, rótulos do seletor Hawkins e uma chave de tradução obsoleta. O CSS recebeu apenas a regra de foco pelo teclado; nenhuma reformulação visual.
+
+VALIDAÇÃO
+- 7 scripts JavaScript sem erros sintáticos.
+- 5 arquivos SVG válidos, referências HTML existentes e IDs estáticos sem duplicação.
+- 392 configurações de renderização em DOM simulado (44 mapas, pisos, rotações e perspectivas).
+- 98 configurações adicionais de controles PT/EN.
+- 232 configurações de variantes/rotações.
+- 4.400 perguntas de treinamento verificadas.
+- 49.000 perguntas de desafio verificadas.
+- Fluxos simulados: estudo, treinamento, desafio concluído, bloqueio de resposta, seleção de piso, mapa de calor, revisão, IDs SVG, histórico, progressos, exportação/importação, redefinição e recuperação de dados inválidos.
+- Compatibilidade com rótulo legado dbd-atlas-beta-progress (formato v1).
+- Script reproduzível: node tests/atlas-regression.cjs
+
+LIMITES
+Execução testada em ambiente de DOM simulado. Não foi possível abrir um Chromium real no ambiente de trabalho; não é confirmação visual, de desempenho real, de touch ou de acessibilidade assistiva. Recomenda-se testar localmente antes de publicar.
+O projeto conserva a estrutura original; uma futura modularização de maps.js e testes em navegadores reais podem facilitar a manutenção, sem exigir refazer a interface.

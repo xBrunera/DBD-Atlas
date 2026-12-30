@@ -1,24 +1,28 @@
-DBD Atlas 1.4-dev.4
-26/12/2026
+DBD Atlas 1.4-dev.31 — revisão geral
+30/12/2026
 
-Extraia todos os arquivos na mesma pasta e abra index.html.
-26 mapas aprovados em 10 reinos completos.
-Springwood: uma configuracao inicial, ruas em T, dois carros de loop e cerca branca.
-Referencias cartograficas: SamoelColt. Obstaculos ilustrativos e variaveis entre partidas.
-Projeto independente da comunidade.
+COMO USAR
+Extraia todos os arquivos na mesma pasta e abra index.html no navegador.
+Para publicar, mantenha os arquivos HTML, CSS, JS e recursos na mesma estrutura.
+O projeto é independente, gratuito e sem afiliação com a Behaviour Interactive.
 
-1.3-dev.2: Badham aprovado; The Game em validação. Andares selecionáveis em estudo; sorteados em treinamento/desafio. Estatísticas agregadas por região.
+ESTADO ATUAL
+44 mapas disponíveis em 20 reinos.
+43 mapas aprovados pelo idealizador; Hartshorne Mall aprovado provisoriamente.
+Hartshorne Mall: pavimento superior 1–9; inferior 2 Baixo e 5 Baixo.
+Referências cartográficas de SamoelColt. Obstáculos são ilustrativos e podem variar por partida.
+As geometrias SVG da versão anterior foram mantidas.
 
-1.3-dev.3: The Game aprovado; Sanctum of Wrath em validação. 25 mapas, 10 reinos disponíveis.
+PROGRESSO
+O formato JSON de backup versão 1 e as chaves localStorage existentes foram mantidos.
+Antes de substituir a versão publicada, recomenda-se exportar o progresso em Configurações.
+Os dados do navegador são associados à origem; abrir arquivos locais ou outro domínio não garante acesso aos mesmos registros.
+Caso haja entradas locais inválidas, as válidas são mantidas e uma cópia de recuperação é armazenada quando possível. A cópia pode ser exportada pelas Configurações.
+A cópia de recuperação bruta é para diagnóstico; não é o backup normal importável.
 
-1.3-dev.4: Sanctum of Wrath aprovado; Family Residence em validação. 26 mapas, 10 reinos disponíveis.
-
-1.3 Stable: Family Residence aprovado. Todos os 26 mapas validados pelo idealizador.
-
-1.4-dev.1: Mount Ormond Resort em validação; 27 mapas disponíveis, 26 aprovados, 11 reinos disponíveis. Cabana elevada no 1, trator no 6.
-
-1.4-dev.3: Mount Ormond Resort aprovado; Ormond Lake Mine em validação. 28 mapas disponíveis, 27 aprovados. Túnel no 8, tubos no 9, torre no 3.
-
-1.4-dev.3: Ormond Lake Mine aprovado; Hawkins em validação. 29 mapas.
-
-1.4-dev.4: Hawkins e Dead Dawg Saloon aprovados. 30 mapas, 13 reinos.
+TESTES
+Execute na raiz do projeto (Node.js):
+  node tests/atlas-regression.cjs
+Os testes usam uma simulação local do DOM, sem dependências externas.
+A validação visual e a interação real em navegador continuam necessárias.
+Consulte REVISAO-TECNICA.txt para o detalhamento da revisão.

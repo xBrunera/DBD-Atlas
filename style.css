@@ -26,3 +26,6 @@ body{background:#0b0c0e;color:#e8e8e8}section{background:#15171b;border-color:#3
 .hawkinsParticle{animation:hawkinsDrift 5s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){.hawkinsParticle{animation:none}}
 .noMotion .hawkinsParticle{animation:none}
+
+/* Keyboard-only focus, without changing the approved map artwork. */
+.sector:focus-visible{outline:2px solid #e8eff6;outline-offset:-2px}

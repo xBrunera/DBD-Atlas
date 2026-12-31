@@ -1,0 +1,50 @@
+DBD Atlas — Forgotten Ruins
+31/12/2026 · 1.4-dev.35
+
+ESCOPO
+Nova entrada no Borgo Devastado. Esquema didático original, em SVG gerado
+pelas mesmas funções do Atlas. Não é reconstrução de planta nem de
+obstáculos do jogo. Mantida a orientação e numeração de superfície
+escolhida pelo idealizador, a partir da referência de KaiserAleex.
+
+SUPERFÍCIE (NUMPAD)
+7 8 9
+4 5 6
+1 2 3
+Main e escadaria: 4. Shack: 3 (exceção à orientação inicial usual).
+Superfície: tons verde-petróleo, sem alteração de geometria, setores ou ícones.
+Portal A: 5 / #38BDF8. Portal B: 1 / #FBBF24. Portal C: 6 / #C084FC.
+
+SUBTERRÂNEO (ESQUEMA CONTÍNUO, AGRUPAMENTOS DIDÁTICOS)
+7 Jaulas | 8 Tortura | 9 Beholder / Saída
+4 Entrada e escadaria | 5 Mid | 6 Túnel
+1 Hall | 2 Biblioteca | 3 Sala do Lich
+O esquema contínuo utiliza uma silhueta irregular, piso compartilhado e divisões ilustrativas originais. Não é uma planta fiel das rotas do jogo.
+As associações numéricas subterrâneas são uma proposta do Atlas,
+não foram definidas pelo idealizador como coordenadas reais.
+A ↔ Mid; B ↔ Biblioteca; C ↔ Saída do Beholder.
+As letras e as cores não mudam ao girar ou trocar de andar.
+
+INTEGRAÇÃO
+Estudo: seletor Surface/Dungeon ou Superfície/Subterrâneo, legenda dos
+portais, rótulos e numeração, rotação, visão superior/isométrica e zoom.
+Treinamento: seleção de pares região/andar; nomes ocultos nos níveis
+mais altos. Os símbolos dos portais permanecem referências visuais.
+Desafios: região e andar são registrados em cada resposta; mantém-se
+a experiência NUMPAD existente (sem uma modalidade separada de quiz
+sobre conexões dos portais).
+Resultados: mapa de calor e revisão filtram/reconstroem o andar registrado.
+Progresso: o cadastro do novo mapa utiliza as mesmas chaves e o mesmo
+formato de backup JSON v1. Como nos mapas anteriores, o treino acumulado
+é agregado por número independentemente do andar.
+Não foram modificadas as geometrias dos 44 mapas anteriores, nem a geometria da superfície do Forgotten Ruins. O subterrâneo foi redesenhado na versão anterior; nesta revisão, somente a paleta do piso da superfície foi alterada.
+
+REFERÊNCIAS / CRÉDITOS
+KaiserAleex (planta de referência e numeração), SamoelColt (referência
+visual). Os diagramas do Atlas são símbolos didáticos originais.
+
+VALIDAÇÃO
+Node.js: node tests/atlas-regression.cjs
+Esquema aprovado pelo idealizador em 31/12/2026. Nesta versão, apenas
+o estado de aprovação e a documentação foram atualizados. O assistente
+não executou testes interativos em navegador real.

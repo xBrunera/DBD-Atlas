@@ -1,5 +1,5 @@
-DBD Atlas 1.4-dev.31 — revisão geral
-30/12/2026
+DBD Atlas 1.4-dev.35 (r1) — Revisão técnica final
+31/12/2026
 
 COMO USAR
 Extraia todos os arquivos na mesma pasta e abra index.html no navegador.
@@ -7,10 +7,11 @@ Para publicar, mantenha os arquivos HTML, CSS, JS e recursos na mesma estrutura.
 O projeto é independente, gratuito e sem afiliação com a Behaviour Interactive.
 
 ESTADO ATUAL
-44 mapas disponíveis em 20 reinos.
-43 mapas aprovados pelo idealizador; Hartshorne Mall aprovado provisoriamente.
+45 mapas disponíveis em 20 reinos.
+44 mapas aprovados pelo idealizador, incluindo Forgotten Ruins; Hartshorne Mall aprovado provisoriamente.
 Hartshorne Mall: pavimento superior 1–9; inferior 2 Baixo e 5 Baixo.
-Referências cartográficas de SamoelColt. Obstáculos são ilustrativos e podem variar por partida.
+Referências cartográficas de SamoelColt e KaiserAleex (Forgotten Ruins). Obstáculos são ilustrativos e podem variar por partida.
+Forgotten Ruins: superfície com Main 4, Shack 3 e portais A 5, B 1, C 6. Subterrâneo em esquema didático contínuo e assimétrico, com numeração própria e divisões ilustrativas, sem precisão de planta de navegação. Consulte INTEGRACAO-FORGOTTEN-RUINS.txt.
 As geometrias SVG da versão anterior foram mantidas.
 
 PROGRESSO
@@ -24,5 +25,5 @@ TESTES
 Execute na raiz do projeto (Node.js):
   node tests/atlas-regression.cjs
 Os testes usam uma simulação local do DOM, sem dependências externas.
-A validação visual e a interação real em navegador continuam necessárias.
-Consulte REVISAO-TECNICA.txt para o detalhamento da revisão.
+Forgotten Ruins aprovado visualmente pelo idealizador em 31/12/2026. A validação interativa completa em navegador real não foi executada pelo assistente.
+Consulte REVISAO-FINAL.txt para o detalhamento desta revisão e REVISAO-TECNICA.txt para a revisão anterior.

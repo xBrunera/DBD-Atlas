@@ -29,3 +29,13 @@ body{background:#0b0c0e;color:#e8e8e8}section{background:#15171b;border-color:#3
 
 /* Keyboard-only focus, without changing the approved map artwork. */
 .sector:focus-visible{outline:2px solid #e8eff6;outline-offset:-2px}
+
+/* Forgotten Ruins: map-scoped legend; no changes to approved map styles. */
+.forgottenLegend{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 5px}
+.forgottenLegendItem{display:inline-flex;align-items:center;gap:7px;padding:5px 8px;border:1px solid #475563;border-radius:6px;background:#191b26;font-size:13px}
+.forgottenLegendItem b{display:inline-grid;place-items:center;width:24px;height:24px;border:1.5px solid currentColor;border-radius:50%;font-size:14px}
+#forgottenNote{display:block;line-height:1.4;margin:6px 0}
+#forgottenLegend[hidden],#forgottenControls[hidden]{display:none}
+
+/* When zoomed, the map owns gestures; scroll normally outside the map. */
+#map.mapZoomed{touch-action:none}

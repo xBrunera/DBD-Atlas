@@ -1,0 +1,59 @@
+DBD ATLAS — REVISÃO TÉCNICA FINAL
+1.4-dev.35 (r1) | 31/12/2026
+Base: ZIP 1.4-dev.35-Mapas-Aprovados, após aprovação de Forgotten Ruins.
+
+CORREÇÕES
+- Validação de histórico: coerência entre configuração, mapas, respostas,
+  resultado agregado e recordes; proteção contra valores numéricos inválidos.
+- Revisão de respostas: tratamento defensivo de variantes e pavimentos
+  ausentes ou inválidos; preservação do progresso legado válido.
+- Redefinição de progresso: reconstrução de recordes afetados a partir das
+  sessões restantes, inclusive quando o recorde anterior não existia;
+  não duplica o armazenamento das respostas no registro de recordes.
+- Importação: ordem de escrita que prioriza liberar espaço e tentativa de
+  rollback dos valores já gravados em caso de falha de localStorage.
+- Treinamento e desafios: atualização seletiva da biblioteca, sem reconstruí-la
+  a cada questão ou resposta; cache dos candidatos de posição dos rótulos.
+- Gestos: zoom e pan alteram o viewBox sem reconstruir o SVG;
+  toques sintéticos logo após gestos são bloqueados.
+- Atalhos: continuam funcionando após clique em botão comum, sem capturar
+  digitação em campos de texto ou controles de seleção.
+- Preferência de animações: desativá-las interrompe o movimento em curso.
+- Midwich: ocultação dos nomes de salas nos níveis que desativam rótulos,
+  conservando as referências visuais de conexões.
+- Traduções de rótulos existentes de Midwich e RPD; glossário atualizado com
+  os portais e a exceção de Shack 3 de Forgotten Ruins.
+
+PRESERVAÇÃO
+- 45 mapas em 20 reinos (44 aprovados, Hartshorne Mall provisório).
+- As geometrias e todos os recursos gráficos externos foram preservados.
+- Comparação da árvore SVG em português, no modo Estudo, com resolução de
+  rótulos, em 408 configurações de mapa/piso/perspectiva/rotação:
+  nenhuma diferença em relação ao ZIP aprovado.
+- Mesmas chaves de localStorage e mesmo formato de backup JSON v1.
+  Entradas antigas válidas mantêm compatibilidade; registros com contradições
+  ou dados inválidos podem ser recusados ou separados para recuperação.
+- Sem dependências externas adicionais; sem alteração da estrutura do site.
+
+TESTES EXECUTADOS
+Comando: node tests/atlas-regression.cjs
+- 408 renderizações SVG; 102 configurações bilíngues; 232 de variantes.
+- 4.500 perguntas de treinamento; 55.000 de desafio (50.000 da regressão
+  existente + 5.000 de confinamento aos 20 reinos).
+- 48 verificações de portais de Forgotten Ruins.
+- 51 verificações de clique em Estudo e 51 de ocultação de rótulos em Avançado.
+- Fluxos de estudo, treinamento, conclusão/cancelamento de desafios, resultados,
+  histórico, mapa de calor, revisão, progresso, backup, importação e reset.
+- Casos de regressão para pisos e variantes inválidos, dados legados,
+  inconsistências no histórico, recordes, falha na gravação, teclado, gestos
+  e traduções.
+- 7 scripts da aplicação e 1 script de testes aprovados no node --check.
+- 5 SVGs externos bem-formados; 6 recursos gráficos externos idênticos;
+  117 IDs estáticos únicos no HTML e todas as referências locais existentes.
+
+LIMITES
+Os testes interativos usam DOM simulado, não navegador real. Não substituem
+a inspeção visual e os testes de desempenho, touch real, acessibilidade
+assistiva e exportação da imagem PNG. Nenhuma publicação no GitHub foi feita.
+Recomenda-se exportar o progresso antes de substituir a versão publicada
+e testar no navegador: rotação, zoom, desafios e importação/exportação.

@@ -1,1 +1,1 @@
-1.4-dev.31 — revisão geral, 44 mapas (43 aprovados e Hartshorne Mall aprovado provisoriamente), 20 reinos.
+1.4-dev.35 (r1) — revisão técnica final; Forgotten Ruins aprovado, 45 mapas (44 aprovados e Hartshorne Mall provisório), 20 reinos.
